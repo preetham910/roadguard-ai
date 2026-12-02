@@ -1,0 +1,3 @@
+ultralytics>=8.3.40
+pyyaml>=6.0
+opencv-python-headless>=4.10.0

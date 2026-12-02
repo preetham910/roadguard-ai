@@ -1,0 +1,13 @@
+# RoadGuard AI - Ultralytics YOLO Dataset Configuration
+# Classes must match backend/app/ai/yolo_service.py CANONICAL_CLASS_MAP
+
+path: ./dataset
+train: train/images
+val: val/images
+test: test/images
+
+nc: 3
+names:
+  0: pothole
+  1: road_crack
+  2: waterlogging

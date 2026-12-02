@@ -1,0 +1,52 @@
+# Environment & Secret Files (NEVER commit secrets)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+build/
+
+# Local SQLite Databases
+*.db
+*.sqlite
+*.sqlite3
+backend/roadguard.db
+
+# Uploaded Media & Local Runs
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Trained Model Weights (*.pt files are large and kept out of Git by default)
+*.pt
+*.onnx
+*.engine
+!backend/weights/README.md
+
+# Training Datasets & Outputs
+training/runs/
+training/dataset/**/images/*
+!training/dataset/**/images/.gitkeep
+training/dataset/**/labels/*
+!training/dataset/**/labels/.gitkeep
+
+# Node.js / Vite Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
